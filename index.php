@@ -244,8 +244,8 @@ $karya = $db->sql("SELECT a.id_karya, a.judul_karya, a.deskripsi, a.gambar,
   </main>
       <!--end::App Main-->
 
-        <footer class="text-center py-3 text-muted">
-          © Gacha Astra
+        <footer class="app-footer text-center">
+          <strong>© Gacha Astra</strong>
         </footer>
 
         <script>
