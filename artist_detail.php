@@ -299,8 +299,8 @@ $open = ($artist['status_commission'] === 'open');
   </main>
       <!--end::App Main-->
 
-        <footer class="text-center py-3 text-muted">
-          © Gacha Astra
+        <footer class="app-footer text-center">
+          <strong>© Gacha Astra</strong>
         </footer>
 
         <script>
