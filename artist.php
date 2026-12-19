@@ -232,8 +232,8 @@ $artists = $db->sql("SELECT r.id_artist, r.username, r.foto_profil, r.status_com
   </main>
       <!--end::App Main-->
 
-        <footer class="text-center py-3 text-muted">
-          © Gacha Astra
+        <footer class="app-footer text-center">
+          <strong>© Gacha Astra</strong>
         </footer>
 
         <script>
