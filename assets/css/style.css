@@ -1,0 +1,49 @@
+/* GACHA ASTRA - MYSTICAL BLUE BACKGROUND */
+
+body.login-page {
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(65, 100, 170, 0.22),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(43, 76, 135, 0.20),
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #080f20,
+            #101d38,
+            #0b1530
+        ) !important;
+}
+
+
+/* Font utama GachaAstra */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Font judul GachaAstra */
+.login-logo,
+.login-logo a {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+}
+
+
+/* Font subjudul */
+.login-box-msg {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.ga-decoration {
+    color: #9bbaff;
+    letter-spacing: px;
+    font-size: 15px;
+    text-align: center;
+}
